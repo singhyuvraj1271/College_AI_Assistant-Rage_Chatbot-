@@ -5,7 +5,7 @@ A Streamlit starter app for a college document Q&A chatbot, live RSS headlines, 
 ## Run locally
 
 1. Install Python 3.10 or newer.
-2. Open a terminal in this project folder (`Project_resume`).
+2. Open a terminal in this project folder (`College_AI_Rage_Chatbot`).
 3. Create and activate a virtual environment:
 
    **Windows PowerShell**
