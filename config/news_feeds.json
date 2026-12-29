@@ -1,0 +1,5 @@
+[
+  {"name": "Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+  {"name": "Education", "url": "https://www.theguardian.com/education/rss"},
+  {"name": "World news", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"}
+]
